@@ -1,0 +1,176 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600&display=swap');
+
+:root {
+  --primary-color: #00bfa6;
+  --secondary-color: #006bff;
+  --gradient: linear-gradient(135deg, var(--secondary-color), var(--primary-color));
+  --bg-color: #f4f7fa;
+  --card-bg: #ffffff;
+  --text-color: #1a1a1a;
+  --radius: 16px;
+  --shadow: 0 6px 25px rgba(0, 0, 0, 0.07);
+}
+
+* {
+  box-sizing: border-box;
+  font-family: 'Poppins', sans-serif;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  background: var(--bg-color);
+  color: var(--text-color);
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+/* Container principale — più compatto */
+.container {
+  background: var(--card-bg);
+  padding: 1.8rem 2rem;
+  border-radius: var(--radius);
+  box-shadow: var(--shadow);
+  max-width: 420px;
+  width: 100%;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+/* ===== Titolo del form ===== */
+.header {
+    text-align: center;
+}
+  
+.title {
+    font-size: 1.5rem;
+    font-weight: 600;
+    background: var(--gradient);
+    background-clip: text;
+    color: transparent; /* fallback standard */
+    -webkit-background-clip: text; /* per Chrome / Safari */
+    -webkit-text-fill-color: transparent; /* mantiene il testo trasparente */
+    letter-spacing: 0.5px;
+    margin-bottom: 0.5rem;
+    animation: fadeIn 0.8s ease;
+}
+  
+.container:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+}
+
+/* Titolo opzionale */
+h1, h2, h3 {
+  text-align: center;
+  font-weight: 600;
+  margin-bottom: 1.2rem;
+  color: var(--secondary-color);
+}
+
+/* Label */
+.form-label {
+  font-weight: 500;
+  color: #333;
+  margin-bottom: 0.4rem;
+}
+
+/* Input e select */
+.form-control,
+.form-select,
+textarea {
+  border-radius: var(--radius);
+  border: 1px solid #ddd;
+  padding: 0.6rem 0.9rem;
+  font-size: 0.95rem;
+  transition: all 0.2s ease-in-out;
+}
+
+.form-control:focus,
+.form-select:focus,
+textarea:focus {
+  border-color: var(--secondary-color);
+  box-shadow: 0 0 0 3px rgba(0, 107, 255, 0.12);
+  outline: none;
+}
+
+/* Bottone principale */
+.btn-primary {
+  background: var(--gradient);
+  border: none;
+  padding: 0.6rem 1.2rem;
+  font-weight: 600;
+  font-size: 0.95rem;
+  border-radius: var(--radius);
+  color: #fff;
+  width: 100%;
+  transition: all 0.3s ease-in-out;
+}
+
+.btn-primary:hover {
+  opacity: 0.9;
+  transform: translateY(-2px);
+  box-shadow: 0 6px 16px rgba(0, 191, 166, 0.25);
+}
+
+/* Spaziatura ridotta tra i campi */
+.mb-3 {
+  margin-bottom: 1rem !important;
+}
+
+/* Animazioni */
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(10px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+.container {
+  animation: fadeIn 0.6s ease-in-out;
+}
+
+/* ===== Responsive ===== */
+@media (max-width: 768px) {
+.container {
+    max-width: 90%;
+    padding: 1.5rem 1.4rem;
+}
+  
+.title {
+    font-size: 1.35rem;
+}
+  
+.form-control,
+.form-select,
+textarea {
+    font-size: 0.9rem;
+    padding: 0.55rem 0.8rem;
+}
+  
+.btn-primary {
+    font-size: 0.9rem;
+    padding: 0.55rem 1rem;
+ }
+}
+  
+@media (max-width: 480px) {
+body {
+      padding: 0.6rem;
+}
+  
+.container {
+    max-width: 100%;
+    padding: 1.2rem;
+    border-radius: 12px;
+}
+  
+.title {
+    font-size: 1.2rem;
+}
+  
+.btn-primary {
+    font-size: 0.85rem;
+    padding: 0.5rem 0.9rem;
+ }
+}
+

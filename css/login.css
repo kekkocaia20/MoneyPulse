@@ -1,0 +1,302 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600&display=swap');
+
+:root {
+  --primary-color: #00bfa6;
+  --secondary-color: #006bff;
+  --gradient: linear-gradient(135deg, var(--secondary-color), var(--primary-color));
+  --bg-color: #f4f7fa;
+  --card-bg: #ffffff;
+  --text-color: #1a1a1a;
+  --radius: 18px;
+  --shadow: 0 8px 30px rgba(0,0,0,0.08);
+}
+
+* {
+  box-sizing: border-box;
+  font-family: 'Poppins', sans-serif;
+}
+
+body {
+  height: 100vh;
+  background: radial-gradient(circle at top right, #e1f6f4, #f9f9f9);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  overflow: hidden;
+}
+
+/* ==== CONTAINER 3D ==== */
+.container {
+  background: var(--card-bg);
+  padding: 3rem 2.5rem;
+  border-radius: var(--radius);
+  box-shadow: var(--shadow);
+  max-width: 400px;
+  width: 100%;
+  text-align: center;
+  transition: all 0.4s ease;
+  transform-style: preserve-3d;
+}
+
+/* ==== LOGO ANIMATO ==== */
+.logo-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin-bottom: 1.5rem;
+  position: relative;
+  animation: fadeIn 1s ease forwards;
+}
+  
+.logo-img {
+  width: 90px;
+  height: auto;
+  filter: drop-shadow(0 0 10px rgba(0,191,166,0.4));
+  animation: glow 3s ease-in-out infinite;
+}
+
+@keyframes glow {
+  0%, 100% { filter: drop-shadow(0 0 10px rgba(0,191,166,0.4)); }
+  50% { filter: drop-shadow(0 0 20px rgba(0,191,166,0.8)); }
+}
+
+/* ==== TESTO ==== */
+h1 {
+  font-weight: 600;
+  font-size: 1.6rem;
+  margin-bottom: 1.5rem;
+  color: var(--text-color);
+  animation: fadeIn 1.2s ease;
+}
+
+h1 span {
+    background: var(--gradient);
+    background-clip: text;
+    -webkit-background-clip: text; /* compatibilità Chrome/Safari */
+    color: transparent;
+    -webkit-text-fill-color: transparent;
+}  
+
+/* ==== FORM ==== */
+.form-label {
+  font-weight: 500;
+  margin-bottom: 0.4rem;
+  text-align: left;
+  display: block;
+}
+
+.form-control {
+  border: none;
+  background: #f0f4f8;
+  border-radius: var(--radius);
+  padding: 0.8rem 1rem;
+  transition: all 0.3s ease;
+  font-size: 0.95rem;
+}
+
+.form-control:focus {
+  background: #fff;
+  box-shadow: 0 0 0 3px rgba(0,191,166,0.2);
+  outline: none;
+}
+
+/* ==== BUTTON ==== */
+.btn {
+  background: var(--gradient);
+  border: none;
+  border-radius: var(--radius);
+  padding: 0.85rem;
+  font-weight: 600;
+  font-size: 1rem;
+  color: white;
+  margin-top: 0.5rem;
+  transition: all 0.4s ease;
+  box-shadow: 0 6px 18px rgba(0,191,166,0.3);
+}
+
+.btn:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 8px 25px rgba(0,191,166,0.4);
+  background-position: right center;
+}
+
+/* ==== LOADER ==== */
+.loader {
+  display: none;
+  margin-top: 1.5rem;
+  text-align: center;
+}
+
+.loader.active {
+  display: inline-block;
+}
+
+.loader:after {
+  content: "";
+  width: 28px;
+  height: 28px;
+  border: 3px solid rgba(0,191,166,0.3);
+  border-top-color: var(--primary-color);
+  border-radius: 50%;
+  display: inline-block;
+  animation: spin 0.8s linear infinite, glowLoader 1.6s ease-in-out infinite;
+}
+
+@keyframes spin {
+  to { transform: rotate(360deg); }
+}
+
+@keyframes glowLoader {
+  0%, 100% { box-shadow: 0 0 10px rgba(0,191,166,0.3); }
+  50% { box-shadow: 0 0 20px rgba(0,191,166,0.7); }
+}
+
+/* ==== ALERT ==== */
+.alert {
+  border-radius: var(--radius);
+  font-size: 0.9rem;
+  margin-bottom: 1rem;
+  animation: fadeIn 0.4s ease;
+}
+
+/* ==== PASSWORD VISIBILITY TOGGLE ==== */
+.password-wrapper {
+    position: relative;
+  }
+  
+  .toggle-password {
+    position: absolute;
+    right: 14px;
+    top: 50%;
+    transform: translateY(-50%);
+    cursor: pointer;
+    color: #888;
+    transition: all 0.2s ease;
+    user-select: none;
+  }
+  
+  .toggle-password:hover {
+    color: var(--primary-color);
+    transform: translateY(-50%) scale(1.1);
+  }
+  
+  .password-wrapper input {
+    padding-right: 2.5rem; /* spazio per l’icona */
+  }
+  
+
+/* ==== ANIMAZIONI ==== */
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(10px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+/* =========================================================
+   RESPONSIVE DESIGN
+========================================================= */
+
+/* ======= Tablet (max 992px) ======= */
+@media (max-width: 992px) {
+    .container {
+      max-width: 480px;
+      padding: 3.5rem 2.8rem;
+      transform: scale(1.15); /* leggero zoom */
+    }
+  
+    h1 {
+      font-size: 1.9rem;
+    }
+  
+    .form-control {
+      padding: 1.1rem 1.3rem;
+      font-size: 1.1rem;
+    }
+  
+    .btn {
+      padding: 1.1rem;
+      font-size: 1.15rem;
+    }
+  }
+  
+  /* ======= Mobile (max 768px) ======= */
+  @media (max-width: 768px) {
+    body {
+      padding: 2rem 1rem;
+    }
+  
+    .container {
+      max-width: 400px;
+      padding: 3rem 2rem;
+      transform: scale(1.25); /* effetto zoom visivo */
+    }
+  
+    h1 {
+      font-size: 1.8rem;
+    }
+  
+    .form-control {
+      padding: 1rem 1.2rem;
+      font-size: 1.05rem;
+    }
+  
+    .btn {
+      font-size: 1.1rem;
+      padding: 1rem;
+    }
+  }
+  
+  /* ======= Small Mobile (max 480px) ======= */
+  @media (max-width: 480px) {
+    body {
+      flex-direction: column;
+      justify-content: flex-start;
+      padding: 2rem 0.5rem;
+      height: auto;
+    }
+  
+    .container {
+      max-width: 95%;
+      padding: 2.5rem 1.5rem;
+      transform: scale(1.35); /* form visivamente più grande */
+    }
+  
+    h1 {
+      font-size: 1.6rem;
+    }
+  
+    .form-control {
+      padding: 1rem 1.1rem;
+      font-size: 1rem;
+    }
+  
+    .btn {
+      padding: 1rem;
+      font-size: 1.05rem;
+    }
+  
+    .logo-img {
+      width: 90px;
+    }
+  }
+  
+  /* ======= Extra small devices (max 360px) ======= */
+  @media (max-width: 360px) {
+    .container {
+      transform: scale(1.45); /* massimo zoom */
+      padding: 2rem 1.2rem;
+    }
+  
+    h1 {
+      font-size: 1.4rem;
+    }
+  
+    .form-control {
+      font-size: 1rem;
+    }
+  
+    .btn {
+      font-size: 1rem;
+    }
+  }
+
+

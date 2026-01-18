@@ -1,0 +1,390 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600&display=swap');
+
+:root {
+  --primary-color: #00bfa6;
+  --secondary-color: #006bff;
+  --gradient: linear-gradient(135deg, var(--secondary-color), var(--primary-color));
+  --bg-color: #f4f7fa;
+  --card-bg: #ffffff;
+  --text-color: #1a1a1a;
+  --radius: 18px;
+  --shadow: 0 8px 30px rgba(0,0,0,0.08);
+
+  --gradient-1: linear-gradient(135deg, #00bfa6, #00e0b8);
+  --gradient-2: linear-gradient(135deg, #ff4d4d, #ff8080);
+  --gradient-3: linear-gradient(135deg, #006bff, #33a1ff);
+}
+
+* {
+  box-sizing: border-box;
+  font-family: 'Poppins', sans-serif;
+}
+
+body {
+  background-color: var(--bg-color);
+  color: var(--text-color);
+  margin: 0;
+  padding: 0;
+}
+
+/* NAVBAR PERSONALIZZATA */
+.navbar {
+    background: var(--gradient);
+    border-bottom: 3px solid rgba(255,255,255,0.2);
+    box-shadow: var(--shadow);
+  }
+  
+.navbar-brand {
+    color: #fff !important;
+    font-weight: 600;
+    font-size: 1.3rem;
+    letter-spacing: 0.5px;
+}
+  
+.navbar-brand:hover {
+  opacity: 0.9;
+}
+  
+/* Link della navbar */
+.nav-link {
+    color: #fff !important;
+    font-weight: 500;
+    transition: all 0.3s ease;
+    margin-left: 15px;
+    border-radius: 8px;
+    padding: 8px 14px;
+}
+  
+.nav-link:hover {
+  background: rgba(255,255,255,0.15);
+  transform: translateY(-2px);
+}
+
+/* CARD RIEPILOGO */
+.card-info {
+  border-radius: var(--radius);
+  color: #fff;
+  padding: 25px;
+  box-shadow: var(--shadow);
+  transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+
+.card-info:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 10px 40px rgba(0, 0, 0, 0.15);
+}
+
+.bg-gradient-1 { background: var(--gradient-1); }
+.bg-gradient-2 { background: var(--gradient-2); }
+.bg-gradient-3 { background: var(--gradient-3); }
+
+.card-info h5 {
+  font-weight: 500;
+  opacity: 0.9;
+}
+
+.card-info h2 {
+  font-weight: 600;
+  margin-top: 10px;
+}
+
+.table {
+    border-collapse: separate;
+    border-spacing: 0 8px;
+    width: 100%;
+  }
+  
+.table thead {
+    background-color: #f8fafc;
+    font-weight: 600;
+    color: var(--text-color);
+    border-bottom: 2px solid #e0e6ed;
+}
+  
+.table thead th {
+    font-size: 0.9rem;
+    padding: 12px 16px;
+    text-transform: uppercase;
+    letter-spacing: 0.3px;
+    text-align: center;
+}
+  
+.table tbody tr {
+    background-color: #fff;
+    border-radius: 12px;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.05);
+    transition: all 0.2s ease;
+}
+  
+.table tbody tr:hover {
+    transform: translateY(-2px);
+    background-color: #f1f5ff;
+}
+  
+.table td {
+  padding: 12px 16px;
+  vertical-align: middle;
+  font-size: 0.95rem;
+  text-align: center;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.table-responsive {
+  width: 100%;
+  overflow-x: auto; /* permette lo scroll orizzontale */
+  -webkit-overflow-scrolling: touch;
+  display: block; /* fondamentale per rendere scrollabile il contenitore */
+}
+  
+/* Badge tipo movimento */
+.badge {
+  font-size: 0.8rem;
+  padding: 6px 10px;
+  border-radius: 8px;
+  font-weight: 500;
+}
+  
+.bg-success {
+  background: var(--gradient-1) !important;
+  color: #fff;
+   box-shadow: 0 2px 6px rgba(0,191,166,0.3);
+}
+  
+.bg-danger {
+  background: var(--gradient-2) !important;
+  color: #fff;
+  box-shadow: 0 2px 6px rgba(255,77,77,0.3);
+}
+  
+/* Bottone elimina */
+.btn-danger {
+    background: var(--gradient-2);
+    border: none;
+    color: #fff;
+    border-radius: 8px;
+    padding: 5px 10px;
+    font-size: 0.85rem;
+    transition: all 0.25s ease;
+}
+  
+.btn-danger:hover {
+    opacity: 0.9;
+    transform: translateY(-1px);
+}
+  
+/* Nessun movimento */
+.text-muted {
+    color: #888 !important;
+    font-style: italic;
+}
+  
+/* Scroll orizzontale su mobile */
+.table-responsive {
+    border-radius: 10px;
+    overflow-x: auto;
+    -webkit-overflow-scrolling: touch;
+}
+
+/* --- FOOTER --- */
+.footer {
+  background: var(--gradient);
+  color: #fff;
+  text-align: center;
+  padding: 40px 0 25px;
+  margin-top: 60px;
+  box-shadow: 0 -5px 20px rgba(0, 0, 0, 0.1);
+}
+
+.footer p {
+  color: rgba(255, 255, 255, 0.85) !important;
+  font-size: 0.9rem;
+  margin-top: 12px;
+  letter-spacing: 0.3px;
+}
+
+/* --- Bottone chiaro --- */
+.btn-view-all {
+  background: #ffffff;
+  color: var(--secondary-color); /* blu principale */
+  font-weight: 600;
+  padding: 10px 26px;
+  border-radius: 10px;
+  border: none;
+  text-decoration: none;
+  transition: all 0.3s ease;
+  position: relative;
+  overflow: hidden;
+  box-shadow: 0 4px 10px rgba(255, 255, 255, 0.2);
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+}
+
+/* Hover elegante */
+.btn-view-all:hover {
+  background: rgba(255, 255, 255, 0.9);
+  color: var(--primary-color);
+  transform: translateY(-2px);
+  box-shadow: 0 6px 20px rgba(255, 255, 255, 0.3);
+}
+
+/* CHART */
+canvas {
+  max-height: 300px;
+}
+
+/* SCROLLBAR personalizzata (solo desktop) */
+::-webkit-scrollbar {
+  height: 8px;
+  width: 8px;
+}
+::-webkit-scrollbar-thumb {
+  background: var(--gradient);
+  border-radius: 10px;
+}
+::-webkit-scrollbar-track {
+  background: #eaeaea;
+}
+
+#msg-success {
+  animation: fadeInDown 0.8s ease;
+}
+
+@keyframes fadeInDown {
+  from { opacity: 0; transform: translateY(-10px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+.welcome-box {
+  animation: fadeInUp 0.8s ease;
+}
+
+.welcome-box h4 {
+  color: var(--text-dark, #1e293b);
+  font-family: 'Poppins', sans-serif;
+  font-weight: 600;
+  letter-spacing: 0.3px;
+}
+
+.welcome-box p {
+  color: var(--text-muted, #6b7280);
+  font-size: 0.95rem;
+  margin-top: 0.25rem;
+}
+
+/* Animazione dolce di entrata */
+@keyframes fadeInUp {
+  from {
+    opacity: 0;
+    transform: translateY(8px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* Larghezze personalizzate per colonne */
+.table th:nth-child(1),
+.table td:nth-child(1) { width: 20%; } /* Data */
+.table th:nth-child(2),
+.table td:nth-child(2) { width: 20%; } /* Tipo */
+.table th:nth-child(3),
+.table td:nth-child(3) { width: 25%; } /* Categoria */
+.table th:nth-child(4),
+.table td:nth-child(4) { width: 20%; } /* Importo */
+.table th:nth-child(5),
+.table td:nth-child(5) { width: 15%; } /* Azioni */
+
+/* --- MEDIA QUERIES PER RESPONSIVENESS --- */
+/* Dispositivi medi e piccoli (Tablet, max 992px) */
+@media (max-width: 992px) {
+/* CARD RIEPILOGO */
+/* Aggiunge spazio tra le card se si trovano su righe diverse */
+.card-info {
+  margin-bottom: 20px;
+  padding: 22px;
+  }
+}
+  
+/* Dispositivi piccoli (Smartphone e Tablet piccoli, max 768px) */
+@media (max-width: 768px) {
+/* BODY & GENERALI */
+body {
+  font-size: 15px; /* Base font leggermente ridotta */
+}
+  
+/* NAVBAR */
+.navbar-brand {
+  font-size: 1.1rem;
+}
+
+/* I link della navbar si riducono e si centrano se usati in un menu a scomparsa */
+.nav-link {
+  margin-left: 0;
+  margin-bottom: 5px;
+  padding: 8px 10px;
+  text-align: center;
+  width: 100%; /* Occupano tutta la larghezza nel menu mobile */
+}
+
+.nav-link[href*="insert"] {
+  padding: 10px 16px;
+}
+  
+/* CARD RIEPILOGO */
+.card-info h5 {
+  font-size: 0.9rem;
+}
+
+.card-info h2 {
+  font-size: 1.6rem;
+}
+    
+/* TABELLA */
+/* Riduce la dimensione del testo e del padding della tabella per schermi stretti */
+.table thead th {
+  font-size: 0.75rem;
+  padding: 10px 10px;
+}
+
+.table td {
+  font-size: 0.85rem;
+  padding: 10px 10px;
+}
+
+.badge {
+  font-size: 0.7rem;
+  padding: 4px 6px;
+}
+
+.btn-danger {
+  font-size: 0.75rem;
+  padding: 4px 8px;
+}
+  
+/* CHART */
+canvas {
+  max-height: 250px; /* Altezza massima ridotta per il grafico */
+ }
+}
+  
+/* Dispositivi molto piccoli (Smartphone stretti, max 576px) */
+@media (max-width: 576px) {
+/* CARD RIEPILOGO */
+.card-info h2 {
+  font-size: 1.4rem;
+}
+  
+/* Elimina la scrollbar personalizzata su mobile, che può interferire */
+::-webkit-scrollbar {
+  display: none;
+  }
+}
+  
+
+
+

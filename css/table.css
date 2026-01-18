@@ -1,0 +1,174 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600&display=swap');
+
+:root {
+  --primary-color: #00bfa6;
+  --secondary-color: #006bff;
+  --bg-color: #f4f7fa;
+  --card-bg: #ffffff;
+  --text-color: #1a1a1a;
+  --radius: 18px;
+  --shadow: 0 8px 30px rgba(0,0,0,0.08);
+
+  --gradient-1: linear-gradient(135deg, #00bfa6, #00e0b8);
+  --gradient-2: linear-gradient(135deg, #ff4d4d, #ff8080);
+  --gradient-3: linear-gradient(135deg, #006bff, #33a1ff);
+}
+
+* {
+  box-sizing: border-box;
+  font-family: 'Poppins', sans-serif;
+}
+
+body {
+  background-color: var(--bg-color);
+  color: var(--text-color);
+  margin: 0;
+  padding: 20px;
+}
+
+/* --- CARD --- */
+.card {
+  border-radius: var(--radius);
+  background: var(--card-bg);
+  box-shadow: var(--shadow);
+  border: none;
+}
+
+/* --- TABELLA --- */
+.table {
+  border-collapse: separate;
+  border-spacing: 0 8px;
+  width: 100%;
+}
+
+.table thead th {
+  font-size: 0.85rem;
+  padding: 12px 16px;
+  text-transform: uppercase;
+  letter-spacing: 0.4px;
+  background-color: #f8fafc;
+  border-bottom: 2px solid #e0e6ed;
+  text-align: center;
+}
+
+.table tbody tr {
+  background-color: #fff;
+  border-radius: 12px;
+  box-shadow: 0 2px 10px rgba(0,0,0,0.05);
+  transition: transform 0.2s ease, background-color 0.2s ease;
+}
+
+.table tbody tr:hover {
+  transform: translateY(-2px);
+  background-color: #f1f5ff;
+}
+
+.table td {
+  padding: 12px 16px;
+  vertical-align: middle;
+  font-size: 0.95rem;
+  text-align: center;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+/* --- BADGE --- */
+.badge {
+  font-size: 0.8rem;
+  padding: 6px 10px;
+  border-radius: 8px;
+  font-weight: 500;
+}
+
+.bg-success {
+  background: var(--gradient-1) !important;
+  color: #fff;
+  box-shadow: 0 2px 6px rgba(0,191,166,0.3);
+}
+
+.bg-danger {
+  background: var(--gradient-2) !important;
+  color: #fff;
+  box-shadow: 0 2px 6px rgba(255,77,77,0.3);
+}
+
+/* --- BOTTONE ELIMINA --- */
+.btn-delete {
+  background: var(--gradient-2);
+  border: none;
+  color: #fff;
+  border-radius: 10px;
+  padding: 6px 12px;
+  font-size: 0.85rem;
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  font-weight: 500;
+  transition: all 0.25s ease;
+  box-shadow: 0 3px 8px rgba(255,77,77,0.25);
+}
+
+.btn-delete:hover {
+  opacity: 0.95;
+  transform: translateY(-2px);
+  box-shadow: 0 4px 12px rgba(255,77,77,0.35);
+}
+
+.btn-delete:active {
+  transform: scale(0.97);
+}
+
+/* --- TABLE RESPONSIVE --- */
+.table-responsive {
+  width: 100%;
+  overflow-x: auto;
+  -webkit-overflow-scrolling: touch;
+  border-radius: 12px;
+  padding-bottom: 8px;
+}
+
+/* --- TESTO NESSUN MOVIMENTO --- */
+.text-muted {
+  color: #999 !important;
+  font-style: italic;
+  font-size: 0.95rem;
+}
+
+.btn-back {
+    background: var(--gradient-3);
+    color: #fff;
+    border: none;
+    border-radius: 10px;
+    padding: 8px 14px;
+    font-weight: 500;
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    box-shadow: 0 3px 8px rgba(0,107,255,0.25);
+    transition: all 0.25s ease;
+    text-decoration: none;
+}
+  
+.btn-back:hover {
+    opacity: 0.95;
+    transform: translateY(-2px);
+    box-shadow: 0 4px 12px rgba(0,107,255,0.35);
+}
+
+/* --- RESPONSIVE --- */
+@media (max-width: 768px) {
+  body {
+    padding: 10px;
+  }
+
+  .table td, .table th {
+    font-size: 0.8rem;
+    padding: 8px 10px;
+  }
+
+  .btn-delete {
+    font-size: 0.8rem;
+    padding: 5px 10px;
+  }
+}
