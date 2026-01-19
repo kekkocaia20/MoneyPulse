@@ -31,11 +31,12 @@ body {
   padding: 3rem 2.5rem;
   border-radius: var(--radius);
   box-shadow: var(--shadow);
-  max-width: 420px;
+  max-width: 400px;
   width: 100%;
   text-align: center;
+  transition: all 0.4s ease;
+  transform-style: preserve-3d;
 }
-
 
 /* ==== LOGO ANIMATO ==== */
 .logo-container {
@@ -193,85 +194,50 @@ h1 span {
 /* =========================================================
    RESPONSIVE DESIGN
 ========================================================= */
-  /* ======= Mobile (max 768px) ======= */
-  @media (max-width: 768px) {
-    body {
-      align-items: flex-start; /* 🔥 chiave */
-      padding-top: 3rem;
-    }
-  
-    .container {
-      max-width: 340px;
-      padding: 2rem 1.4rem;
-    }
-  
-  
-    h1 {
-      font-size: 1.8rem;
-    }
-  
-    .form-control {
-      padding: 1rem 1.2rem;
-      font-size: 1.05rem;
-    }
-  
-    .btn {
-      font-size: 1.1rem;
-      padding: 1rem;
-    }
+
+/* ======= Tablet (max 992px) ======= */
+/* Tablet */
+@media (max-width: 992px) {
+  .container {
+    max-width: 440px;
+    padding: 3rem 2.5rem;
   }
-  
-  /* ======= Small Mobile (max 480px) ======= */
-  @media (max-width: 480px) {
-    body {
-      flex-direction: column;
-      justify-content: flex-start;
-      padding: 2rem 0.5rem;
-      height: auto;
-    }
-  
-    .container {
-      max-width: 100%;
-      padding: 1.6rem 1.2rem;
-      border-radius: 14px;
-    }
-  
-    h1 {
-      font-size: 1.6rem;
-    }
-  
-    .form-control {
-      padding: 1rem 1.1rem;
-      font-size: 1rem;
-    }
-  
-    .btn {
-      padding: 1rem;
-      font-size: 1.05rem;
-    }
-  
-    .logo-img {
-      width: 90px;
-    }
+
+  h1 {
+    font-size: 1.8rem;
   }
-  
-  /* ======= Extra small devices (max 360px) ======= */
-  @media (max-width: 360px) {
-    .container {
-      padding: 2rem 1.2rem;
-    }
-  
-    h1 {
-      font-size: 1.4rem;
-    }
-  
-    .form-control {
-      font-size: 1rem;
-    }
-  
-    .btn {
-      font-size: 1rem;
-    }
+}
+
+/* Mobile */
+@media (max-width: 768px) {
+  body {
+    padding: 1.5rem 1rem;
   }
+
+  .container {
+    max-width: 100%;
+    padding: 2.5rem 1.8rem;
+  }
+
+  h1 {
+    font-size: 1.6rem;
+  }
+
+  .btn {
+    font-size: 1.05rem;
+  }
+}
+
+/* Small mobile */
+@media (max-width: 480px) {
+  .container {
+    padding: 2.2rem 1.5rem;
+  }
+
+  h1 {
+    font-size: 1.5rem;
+  }
+}
+
 
 
