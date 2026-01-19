@@ -31,12 +31,11 @@ body {
   padding: 3rem 2.5rem;
   border-radius: var(--radius);
   box-shadow: var(--shadow);
-  max-width: 400px;
+  max-width: 420px;
   width: 100%;
   text-align: center;
-  transition: all 0.4s ease;
-  transform-style: preserve-3d;
 }
+
 
 /* ==== LOGO ANIMATO ==== */
 .logo-container {
@@ -194,41 +193,18 @@ h1 span {
 /* =========================================================
    RESPONSIVE DESIGN
 ========================================================= */
-
-/* ======= Tablet (max 992px) ======= */
-@media (max-width: 992px) {
-    .container {
-      max-width: 480px;
-      padding: 3.5rem 2.8rem;
-      transform: scale(1.15); /* leggero zoom */
-    }
-  
-    h1 {
-      font-size: 1.9rem;
-    }
-  
-    .form-control {
-      padding: 1.1rem 1.3rem;
-      font-size: 1.1rem;
-    }
-  
-    .btn {
-      padding: 1.1rem;
-      font-size: 1.15rem;
-    }
-  }
-  
   /* ======= Mobile (max 768px) ======= */
   @media (max-width: 768px) {
     body {
-      padding: 2rem 1rem;
+      align-items: flex-start; /* 🔥 chiave */
+      padding-top: 3rem;
     }
   
     .container {
-      max-width: 400px;
-      padding: 3rem 2rem;
-      transform: scale(1.25); /* effetto zoom visivo */
+      max-width: 340px;
+      padding: 2rem 1.4rem;
     }
+  
   
     h1 {
       font-size: 1.8rem;
@@ -255,9 +231,9 @@ h1 span {
     }
   
     .container {
-      max-width: 95%;
-      padding: 2.5rem 1.5rem;
-      transform: scale(1.35); /* form visivamente più grande */
+      max-width: 100%;
+      padding: 1.6rem 1.2rem;
+      border-radius: 14px;
     }
   
     h1 {
@@ -282,7 +258,6 @@ h1 span {
   /* ======= Extra small devices (max 360px) ======= */
   @media (max-width: 360px) {
     .container {
-      transform: scale(1.45); /* massimo zoom */
       padding: 2rem 1.2rem;
     }
   
